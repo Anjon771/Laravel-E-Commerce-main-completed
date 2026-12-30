@@ -1,56 +1,20 @@
-# Laravel E-Commerce Website
-A Computer Selling Wesbsite(E-Commerce) with Laravel 10.x
-## 🧰 Languages & Tools
+# Forty Tabs
 
-<img src="https://github.com/devicons/devicon/blob/master/icons/laravel/laravel-plain-wordmark.svg" title="Laravel" alt="Laravel" width="70" height="70"/>&nbsp;
+a laptop shop website where a laptop opens, fills with tabs and is saved at the last moment It works on phones and computers.
 
-## Features
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-- User & Admin Pages
-- User can signup for free
-- User Should verify his emil while signing up
-- User can add product to cart and delete them from cart
-- User can do the payment with both Payment by card or cash on delivery
-- User can update his/her email, password and delete his/her account
-- User can track his/her order by tracking id related to order and view the order delivery status
-- Admin can deactive, active and delete users
-- Admin can add, remove, update products
-- Admin can cancel and update the delivery status of each product
-- Admin can print the bill realted to each product
-- Much more features
+## Run it
 
+Open `index.html` in a browser. There is nothing to install.
 
-## Screenshots
+## Change it
 
-<h3>Home Page of the Web</h3>
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/homepage.png'>
+This is a demo. Orders are not sent anywhere.
 
+## Source
 
-<h3>Shop Page of the Web</h3>
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/shop.png'>
-
-<h3>Product Page of the Web</h3>
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/products.png'>
-
-<h3>Product Details Page of the Web</h3>
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/product-details.png'>
-
-<h3>User Cart Page of the Web</h3>
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/cart.png'>
-
-<h3>Payment With Cart Page</h3>
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/payment.png'>
-
-<h3>Payment with Strip API</h3>
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/stripe%20payment.png'>
-
-<h3>User Verify Email</h3>
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/verify%20email.png'>
-
-<h3>Admin Dashboard</h3>
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/admin%20dashboard.png'>
-
-<h3>Add Product Page</h3>
-<img src='https://github.com/nazir20/Laravel-E-Commerce/blob/main/screenshots/add%20product.png'>
-
+Based on Laravel E-Commerce The page, styles and scripts were rewritten; the images come from the original.
